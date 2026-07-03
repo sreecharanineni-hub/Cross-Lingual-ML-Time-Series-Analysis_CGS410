@@ -61,12 +61,3 @@ The project is structured into a highly modular pipeline:
 * **Hypothesis 1 (Cognitive Load)**: Supported. Real human languages actively suppress memory burden, remaining strictly below the random baseline waveforms across all 10 evaluated languages.
 * **Hypothesis 2 (Typology Shapes)**: Supported. SOV (head-final) and SVO (head-initial) languages exhibit distinctly different cognitive peak timings and amplitudes due to deferred vs. continuous dependency resolution.
 * **Hypothesis 3 (LLM Alignment)**: Partially Supported. Causal LLM attention partially mimics the directional shape of human working memory but significantly underestimates the cumulative peak magnitude and peaks much earlier than humans do.
-
-## Collaborators
-
-* Tushar Bagani (241108)
-* Rishitesh Kesri (240871)
-* Divya Prakash Pandey (240369)
-* Ineni Sree Charan (240464)
-* Bhavesh Bisen (240267)
-* Harsh Mehra (240431)
